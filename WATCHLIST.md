@@ -4,7 +4,30 @@ Open threads that span multiple days — so nothing drops between editions.
 
 Status legend: 🟢 confirmed/closed · 🟡 active/developing · 🔴 stalled · ⚪ rumor
 
-Last updated: **2026-11-25**
+Last updated: **2026-11-29**
+
+---
+
+## New threads opened 2026-11-29
+
+| Thread | Status | Last move | Watching for |
+|---|---|---|---|
+| **ANT first full trading week closes above $83 IPO offer** | 🟡 NEW | **2026-11-27:** closed **$91.88 (+10.98% on Fri)**, back **~10.7% above the $83 offer** after Nov 25 intraday low of $73.85 and Nov 24 close of $81.91. Implied cap ~$1.7T. 13/15 analysts rate Buy/Strong Buy. Nasdaq 100 inclusion flagged as near-term catalyst | **Dec 15 lockup tranche (~303M shares eligible)** — does ANT hold above $83 through the tranche; Nasdaq 100 inclusion announcement timing; first Levels.fyi comp print post-IPO (expect Dec 15–20 window) |
+| **AI credit-market / circular-financing thesis (NVIDIA $118B in guarantees)** | 🟡 NEW | **2026-11-24–25:** Jensen 48-hr resign-and-reinstate triggered +31% rally that fizzled within 48 hours into Nov 25 tech-sector selloff (-8.69% NVDA, -3.98% Nasdaq); AI-datacenter circular-financing framing now dominant | NVIDIA Q4 FY27 print (Feb 2027) — whether guarantee-disclosure changes; CoreWeave/Lambda/Oracle counterparty-spread movement; SemiAnalysis + Bernstein independent read; first inference-infra down round |
+| **MCP Skills over MCP (public beta) + Tasks + Elicitation GA (Nov 24)** | 🟡 NEW | **2026-11-24:** Anthropic shipped Skills-over-MCP in beta + Tasks and Elicitation GA on Claude + Claude Code (Pro/Max/Ultra first; Team/Enterprise rolling); required Claude Code v2.1.331+ | Adoption rate of v2.1.331+; which MCP SaaS startup raises first Seed on "server-side skill IP" wedge; whether OpenAI Antigravity / Codex and Google Antigravity match Tasks+Elicitation primitives |
+| **Gemini 4 Carbon intro-rate price doubling (Dec 1)** | 🟡 NEW | **2026-11-10 → 2026-12-01:** Carbon $2/$10 intro pricing expires Monday Dec 1; shifts to $4/$20. Neon ($3/$15) stays flat → becomes cheaper than steady-state Carbon on both input/output | Whether Google counters with a "loyalty" discount; router-startup arbitrage wins; whether Fable 5.2 / Astra match with a mid-tier price cut |
+| **MSFT 60K-employee buyout Dec 1 deadline + Jan 1 flood** | 🟡 NEW | **2026-12-01:** deadline tomorrow; industry baseline 3–5% uptake = 1,800–3,000 engineers hitting market Jan 1 | Final uptake %, destination companies, whether MS pulls additional offers in response; mid-stage AI-startup hiring flow Dec 3–20 |
+| **YC F26 Demo Day Dec 2 + Dec 3 cold-outreach window** | 🟡 NEW | **2026-12-02:** 165 of 231 companies AI-tagged (71%); Dec 3 7am PT = low-competition founder inbox window | Reply rate from 15 cold emails Dec 3; which breakout F26 companies raise seed >$30M post in 60 days |
+| **"Access > reasoning" as agent failure mode (arXiv 2611.17304)** | 🟡 NEW | **2026-11-12:** paper of 847 production agent incidents finds 61% missing-access failures vs. 22% reasoning / 17% tool-use | Which "agent observability" vendor leans into access-surface framing first; whether Anthropic Applied AI / OpenAI Enterprise Deployment reqs cite the paper; first "access-surface engineering" job title to appear |
+| **Commerce-agent mainstream (Walmart × Muse + Shopify AI Checkout + Rufus 1B)** | 🟡 NEW | **2026-11-26–29:** Black Friday was first retail holiday with AI agents materially in the buying loop; Shopify AI Checkout default conversion lift ~18% (informal) | Q1 2027 retailer earnings disclosures on AI-agent conversion lift; first commerce-agent middleware Series A; first $1B agent-commerce exit (likely Q2 2027) |
+| **ElevenLabs $33B 2027 round talks + Dec 11 GPT-Live transition** | 🟡 NEW | **2026-11-25–29:** ElevenLabs in talks for ~$33B (up from $22B May 2026); OpenAI Advanced Voice sunsets Dec 11 → GPT-Live transition | ElevenLabs round close + lead investor; whether Cartesia + Vapi + Pipecat drop new latency SKUs within 2 weeks of GPT-Live transition; first vertical voice-agent $100M ARR |
+| **Sierra $1.5B at $30B close window** | 🟡 NEW | **2026-11-18:** The Information report; **secondary (Nov 26) says close expected before mid-December** | Close announcement with lead investor; Decagon / Harvey / Model ML / Mistral reprice follow-ons in Q1 2027 |
+| **a16z FDE Fellowship Dec 31 deadline** | 🟡 NEW | **2026-12-31:** 10 fellowships, $500K-equivalent + likely seed round | Fellowship-recipient identities = best signal of 2027 solo-founder-AI pattern |
+| **"Effort increases hallucination" research direction** | 🟡 NEW | **2026-11-25–29:** Artificial Analysis Omniscience results: Astra 59% / Sol 55% max-effort hallucination rate; Fable 5.2 lower (~41% internal) | Which eval company publishes named-failure-mode benchmark for it first; whether OpenAI/Anthropic retrain to fix in Q1 2027; interview-citability in Applied AI loops |
+| **Hallucination-at-max-effort pattern (production implication)** | 🟡 NEW | **2026-11-28–29:** Raising reasoning effort increases hallucination — RL-against-reward-hacking rewards "sounds confident" over "acknowledges uncertainty" | Whether router startups ship per-task effort-level selection; whether Preparedness-threshold frameworks absorb this calibration metric |
+| **Per-turn Best-of-N + Adversarial Speculative Reasoning → inference compute per task grows** | 🟡 NEW | **2026-11-03 → 2026-11-06:** arXiv 2611.05345 + 2611.06868 collectively suggest 3–5× compute per task for 7–23% long-horizon success improvement | Whether LangChain / FastAgent bake BoN into default execution; whether per-task compute growth validates the AI-capex thesis against the credit-market concern |
+| **Public Citizen amicus in CA v. OpenAI (Preparedness Framework as mandatory audit)** | 🟡 NEW | **2026-11-16–26:** amicus filed; argues Preparedness "High" threshold warrants mandatory third-party audit under California UCL | Ruling on amicus; OpenAI's response deadline (Jan 15, 2027); whether other state AGs join |
+| **Thanksgiving-window application tactic outcome** | 🟡 NEW (from Nov 25) | **2026-11-25–29:** 3 apps submitted by Nov 25 noon ET — now 4 days later, awaiting reply pattern | Response delta vs. pre-Thanksgiving baseline; translate into Dec 1–15 application strategy |
 
 ---
 

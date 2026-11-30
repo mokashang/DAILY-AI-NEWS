@@ -1,15 +1,15 @@
 # Career & Startup — 2026-11-30
 
-Seven career/startup signals from Nov 15–30. Headline: **the Dec-9-and-Nov-26 double-wave (MSFT buyout + SAP layoffs) will dislocate the Jan 2027 hiring market** — apply before Dec 15 if you want your application reviewed before the pool doubles overnight. **Anthropic ANT is public** and the RSU math is now fully legible — comp negotiations re-anchor to ANT's traded price. **November funding ran $17B across 42 agent rounds** (Model ML $250M, Traversal $120M, Rox $100M, LangChain $300M) — Series B vertical-agent startups are the highest-leverage hiring lane for a CS grad right now. **Entry-level Big Tech hiring is down 65%** vs 2019 per SignalFire; the counterweight is **IBM tripling entry-level hiring**, LinkedIn +40% on its intern program, and the Series B wave above. **Ramp AI Index** puts **Anthropic at 49.3% token-spend share** — this validates the user's Anthropic-first portfolio bet. **Anthropic Residency / Fellowship 2027 windows closed Nov 22** — next cycle is Q1 2027.
+Seven career/startup signals from Nov 15–30. Headline: **the Dec-1 MSFT cliff (tomorrow) + Nov-26 SAP 10K cuts will dislocate the Jan 2027 hiring market** — apply before Dec 15 if you want your application reviewed before the pool doubles overnight. **Anthropic ANT is public** and the RSU math is now fully legible — comp negotiations re-anchor to ANT's traded price. **November funding ran $17B across 42 agent rounds** (Model ML $250M, Traversal $120M, Rox $100M, LangChain $300M) — Series B vertical-agent startups are the highest-leverage hiring lane for a CS grad right now. **Entry-level Big Tech hiring is down 65%** vs 2019 per SignalFire; the counterweight is **IBM tripling entry-level hiring**, LinkedIn +40% on its intern program, and the Series B wave above. **Ramp AI Index** puts **Anthropic at 49.3% token-spend share** — this validates the user's Anthropic-first portfolio bet. **Anthropic Residency / Fellowship 2027 windows closed Nov 22** — next cycle is Q1 2027.
 
 Tags: `#careers #fde #startup #anthropic #comp #timing`
 
 ---
 
-## 1. Microsoft Dec 9 + SAP Nov 26 10K cuts — one double-wave hits the hiring market Jan 1 {#1-msft-sap-wave}
+## 1. Microsoft Dec 1 (tomorrow) + SAP Nov 26 10K cuts — one double-wave hits the hiring market Jan 1 {#1-msft-sap-wave}
 
 **What happened (2026-10-26 → 2026-11-26):**
-- **Microsoft Voluntary Exit Offer**: ~60K eligible (≈27% of workforce); **decision deadline Dec 9** (correction from Nov 14 edition which stated Dec 1); exits Dec 31.
+- **Microsoft Voluntary Exit Offer**: ~60K eligible (≈27% of workforce); **decision deadline Dec 1, 2026 (tomorrow)**; exits Dec 31. One 247WallSt Nov 17 writeup cited a Dec 9 engineer-specific window, but the headline 60K-person program consistently reads Dec 1 across primary + secondary coverage.
 - Microsoft publicly expects **<5% uptake** → **~1,800–3,000 ex-MSFT engineers** on the market Jan 1. **Marketing, Commercial Business, Security units excluded.**
 - **SAP (Nov 26):** at least **10,000 positions** (~9% of workforce) to be cut as part of AI restructuring per Bloomberg.
 - **Salesforce (Nov 17):** another layoffs round reported by Business Insider; count undisclosed.
@@ -24,7 +24,7 @@ Tags: `#careers #fde #startup #anthropic #comp #timing`
 
 ### Why it matters to you
 
-- **Job lens:** **Correction — MSFT deadline is Dec 9, not Dec 1. You have one extra week.** Use it. When ~2,000 ex-MSFT + some number of ex-SAP engineers hit LinkedIn simultaneously Jan 1, mid-stage AI startup applicant pools will double. **Apply before Dec 15.** One-sitting target this week: Glean (Founding FDE), Distyl, Decagon, Sierra, Harvey (from Nov 14 list) + **LangChain** (new, post-$3B round) + **Model ML** (new, $250M Series B Nov 17) + **Traversal** (new, $120M at $1B Nov 3).
+- **Job lens:** **The Dec 1 deadline is tomorrow.** This Monday is the last business day to get your résumé in front of hiring managers before the wave crests. When ~2,000 ex-MSFT + some number of ex-SAP engineers hit LinkedIn simultaneously Jan 1, mid-stage AI startup applicant pools will double. **Apply before Dec 15.** One-sitting target this week: Glean (Founding FDE), Distyl, Decagon, Sierra, Harvey (from Nov 14 list) + **LangChain** (new, post-$3B round) + **Model ML** (new, $250M Series B Nov 17) + **Traversal** (new, $120M at $1B Nov 3).
 - **Startup lens:** Ex-MSFT + ex-SAP engineers with vested RSUs + severance = **seed-check angel supply + enterprise-integration talent supply** for Q1 2027. Fundraising window for ex-MSFT angel budgets opens **mid-Jan through late-Feb**. Target Copilot / Azure AI alums + SAP integration veterans specifically.
 - **Insight:** This is the **third MSFT voluntary-exit in 2026** — "pay to leave" is now Big Tech's preferred RIF substitute. Expect Google / Meta / Amazon to copy in H1 2027. Your résumé's main job is **to not look like an engineer who got paid to leave** — lead with shipped artifacts, live links, cost-reduction numbers, eval tables.
 

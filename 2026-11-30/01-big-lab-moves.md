@@ -1,6 +1,6 @@
 # Big Lab Moves — 2026-11-30
 
-The fortnight the frontier re-priced itself three ways: **Anthropic went public as ANT on Nov 19** (priced $83, closed day one $97.17, $1.76T first-close valuation, $81.3B raise — the largest IPO on record), **OpenAI retook the AA Intelligence Index with GPT-6.2 Astra + Sol on Nov 17** at $8/$40 input/output per M (same as Fable 5.2 — three labs are now bunched at the frontier price point), and the **US BIS closed the Singapore/Malaysia GPU-remote-service loophole on Nov 19**, which is the single biggest structural move on China AI access since the 2023 chip controls. NVIDIA reported **$115.8B Q3 FY27 (+103% YoY)** and shipped Vera Rubin NVL72 to five hyperscalers. Anthropic kept shipping *through* the IPO window — **Claude Ship + Install-as-App + Skills-over-MCP** betas on Nov 23–24. Microsoft's 60K-person **voluntary-exit deadline moved to Dec 9** (not Dec 1 as the Nov 14 edition stated) and **SAP announced 10K AI-restructuring cuts** on Nov 26 — those two waves land on the hiring market simultaneously Jan 1. A couple of items below are sourced through secondary aggregators (lab newsrooms slow to index post-IPO) — tagged accordingly; verify any number before putting it in a résumé.
+The fortnight the frontier re-priced itself three ways: **Anthropic went public as ANT on Nov 19** (priced $83, closed day one $97.17, $1.76T first-close valuation, $81.3B raise — the largest IPO on record; closed Nov 27 at $91.88), **OpenAI retook the AA Intelligence Index with GPT-6.2 Astra + Sol on Nov 17** at $8/$40 input/output per M (same as Fable 5.2 — three labs are now bunched at the frontier price point), and the **US BIS closed the Singapore/Malaysia GPU-remote-service loophole on Nov 19**, which is the single biggest structural move on China AI access since the 2023 chip controls. NVIDIA reported **$115.8B Q3 FY27 (+103% YoY)** and shipped Vera Rubin NVL72 to five hyperscalers. Anthropic kept shipping *through* the IPO window — **Claude Ship + Install-as-App + Skills-over-MCP** betas on Nov 23–24, plus **Tasks + Elicitation GA** on Nov 24 (per the 2026-11-29 daily edition). Microsoft's 60K-person **voluntary-exit deadline is Dec 1** (tomorrow) and **SAP announced 10K AI-restructuring cuts** on Nov 26 — those two waves land on the hiring market simultaneously Jan 1. A couple of items below are sourced through secondary aggregators (lab newsrooms slow to index post-IPO) — tagged accordingly; verify any number before putting it in a résumé.
 
 Tags: `#labs #anthropic #openai #nvidia #google #ipo #chips #policy #products`
 
@@ -130,10 +130,10 @@ Tags: `#labs #anthropic #openai #nvidia #google #ipo #chips #policy #products`
 
 ---
 
-## 6. Microsoft buyout deadline is Dec 9, not Dec 1; SAP announces 10K AI-restructuring cuts {#6-msft-sap-wave}
+## 6. Microsoft Dec 1 (tomorrow) + SAP announces 10K AI-restructuring cuts {#6-msft-sap-wave}
 
-**What happened (2026-11-14 → 2026-11-26):**
-- **Microsoft Voluntary Exit Offer:** ~60K eligible (≈27% of workforce). **Decision deadline Dec 9** (correction from Nov 14 edition, which stated Dec 1). Exits by Dec 31.
+**What happened (2026-10-26 → 2026-11-26):**
+- **Microsoft Voluntary Exit Offer:** ~60K eligible (≈27% of workforce). **Decision deadline Dec 1, 2026 (tomorrow)** — one 247WallSt Nov 17 writeup cited a Dec 9 engineer-specific window, but the headline 60K program consistently reads Dec 1 across primary + secondary coverage. Exits by Dec 31.
 - Microsoft publicly expects **<5% uptake** → **1,800–3,000 ex-MSFT engineers** on the market Jan 1. **Marketing, Commercial Business, Security units excluded.**
 - **SAP (Nov 26, Bloomberg):** at least **10,000 positions** (~9% of workforce) to be cut as part of AI restructuring. Overlapping hiring window.
 - **Salesforce (Nov 17):** another round of layoffs reported by Business Insider; count undisclosed.
@@ -148,7 +148,7 @@ Tags: `#labs #anthropic #openai #nvidia #google #ipo #chips #policy #products`
 
 ### Why it matters to you
 
-- **Job lens:** **Correction from the Nov 14 edition — the MSFT deadline is Dec 9, not Dec 1.** You have one extra week. Use it. When ~2,000 ex-MSFT + a chunk of ex-SAP engineers hit LinkedIn simultaneously Jan 1, **mid-stage AI startup applicant pools will double overnight**. Get your résumé in front of hiring managers **before Dec 15**. One-sitting target this week: Glean (Founding FDE), Distyl, Decagon, Sierra, Harvey (from the Nov 14 edition) + **LangChain** (new, post-round) + **Model ML** (new, $250M Series B Nov 17).
+- **Job lens:** **The Dec 1 deadline is tomorrow.** When ~2,000 ex-MSFT + a chunk of ex-SAP engineers hit LinkedIn simultaneously Jan 1, **mid-stage AI startup applicant pools will double overnight**. Get your résumé in front of hiring managers **before Dec 15**. One-sitting target this week: Glean (Founding FDE), Distyl, Decagon, Sierra, Harvey (from the Nov 14 edition) + **LangChain** (new, post-round) + **Model ML** (new, $250M Series B Nov 17).
 - **Startup lens:** Ex-MSFT + ex-SAP engineers with vested RSUs + severance = **seed-check angel supply + enterprise-integration talent supply** in Q1 2027. If you're fundraising, the mid-Jan to late-Feb window is when ex-MSFT angel budgets unlock. Target **Copilot / Azure AI** team alums + **SAP integration** veterans — they are the exact human-capital profile that F500 enterprise-AI startups need.
 - **Insight:** This is the **third voluntary-exit program at MSFT in 2026** — "pay to leave" is now Big Tech's preferred RIF substitute. Expect **Google, Meta, Amazon** to copy the template in H1 2027. Your résumé's main job in 2026 is **to not look like an engineer who got paid to leave**: lead with shipped artifacts, live links, cost-reduction numbers.
 

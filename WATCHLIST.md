@@ -4,7 +4,25 @@ Open threads that span multiple days — so nothing drops between editions.
 
 Status legend: 🟢 confirmed/closed · 🟡 active/developing · 🔴 stalled · ⚪ rumor
 
-Last updated: **2026-05-22**
+Last updated: **2026-12-05**
+
+## New threads added 2026-12-05
+
+| Thread | Status | Last move | Watching for |
+|---|---|---|---|
+| **Anthropic lattice-cryptography papers + AI-discovered quantum attack** | 🟡 NEW | **2026-11-30:** 4 papers released; Claude-discovered quasi-polynomial quantum algorithm against structured lattices (ML-KEM, ML-DSA); 3 companion papers strengthen unstructured-lattice confidence; pre-review w/ outside cryptographers + USG | First commercial product to pivot default primitive from structured to unstructured; NIST response; first "crypto-agility" startup Series A |
+| **EU AI Act first formal probes (OpenAI + Anthropic)** | 🟡 NEW | **2026-10-14** confirmed by VP Virkkunen; writeups peaked this week; Commission says voluntary docs were "insufficient" | Whether the Act reaches development/testing or only market deployment; first penalty or agreement; adjacent probes against Google/Meta/Mistral |
+| **Pacing 2.0 + Anthropic loss-curve disclosure** | 🟡 NEW | **2026-11-30** Pacing 2.0 essay (14-day waiting period, pretraining pushed to Jan 2027); **Dec 4** training loss curves published; Jared Kaplan says OpenAI's yardstick "misses big gains and is easy to game" | Whether OpenAI matches the 6-week delay; signature status on the rumored bilateral API cross-testing contract; next lab to publicly pace |
+| **AWS AI Factories / Claude on-prem — 14-region preview** | 🟡 | Confirmed through Day 4 (Dec 4); Nitro v7 + Managed Agents in preview | Open contradiction: does agent memory/session live in-facility or in Bedrock? Resolve before pitching pilot; Azure / GCP marketing-equivalent isolation stories in Q1 |
+| **OpenAI Dots default-on Enterprise worldwide** | 🟡 NEW | **2026-12-02:** rollout to Plus/Pro/Business/Enterprise globally; free trial through Jan 13, 2027 | Jan 14 billing-live inflection; Activity view ship date; per-Dot memory delete feature |
+| **Databricks $232B pre-money TPG round** | 🟡 NEW | **2026-12-02** Bloomberg reports $2-3B in talks; last round was $190B (Aug) | Closing announcement; TPG term sheet; IPO filing timeline (Q2 2027?) |
+| **ANT Dec 15 first-tranche unlock + Dec 21 Nasdaq-100 add** | 🟡 | Trades ~$88 Fri Dec 4; 303M shares to unlock Dec 15 (174M Class A + 129M Class N per 424B4); Nasdaq-100 "on track" per Admiral Markets (unconfirmed) | Dec 15 price reaction; Dec 21 Nasdaq-100 confirmation; first ex-Anthropic founder posts (expected Jan) |
+| **Policy Engineer / AI Act Response Engineer as new role class** | 🟡 NEW | 3 Nov 30-Dec 4 events converged (lattice, AI Act probes, Pacing 2.0) | First formal "Policy Engineer" posting from Anthropic/OpenAI/Mistral/Scale; comp bands; first "AI Act Response Engineer" at an EU-headquartered lab |
+| **Verification + Memory + Governance as Q1 2027 startup wedge trio** | 🟡 NEW | TURF (2612.04571), EMMA (2612.01725), Credo AI / Holistic AI already in-market | First well-funded (Series A+) AI Act GRC startup announcement; first production-grade verification layer in a commercial agent stack |
+
+---
+
+
 
 ---
 

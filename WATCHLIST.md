@@ -4,7 +4,16 @@ Open threads that span multiple days — so nothing drops between editions.
 
 Status legend: 🟢 confirmed/closed · 🟡 active/developing · 🔴 stalled · ⚪ rumor
 
-Last updated: **2026-05-22**
+Last updated: **2026-12-06**
+
+**Week of 2026-12-06 new threads (see [`2026-12-06/00-tldr.md`](./2026-12-06/00-tldr.md#watchlist-deltas) for full deltas):**
+- 🆕 **AI-labs-as-NatSec thread (Dec 5 PQC statement)** — formalized by Anthropic + OpenAI joint cryptography disclosure. Watch for USG-coordinated response + CISA guidance in Dec/Jan; new hiring surface at $300-700K TC.
+- 🆕 **Amazon Ergo as AWS's own open-weight frontier** — generally available on Bedrock, 400+ tok/s on Trainium3SR. Watch Dec 10-20 for independent benchmarks + first non-AWS inference endpoint.
+- 🆕 **AWS Greenlight automated-reasoning guardrails** — preview service, deterministic rules an agent can't talk its way around. Watch for first Fortune-500 Bedrock pilot customer disclosure.
+- 🆕 **MCP honeypot / AI-agent-detection tier** — opened by AWS MadPot Dec 3 report + arXiv 2610.26664 / 2611.07611. Detection-tier is the market gap; expect 2-3 Q1 2027 seed rounds in this category.
+- 🆕 **Post-quantum crypto migration as hiring + startup wedge** — 9 industry co-signers (Dec 2) + 2 lab joint statement (Dec 5); commits budget to 2027 migration engineering across all nine.
+
+**Older (pre-2026-12-06) threads below. Many have been superseded; re-verify before relying on specific numbers.**
 
 ---
 

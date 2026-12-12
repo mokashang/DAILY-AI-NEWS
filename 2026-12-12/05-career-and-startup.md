@@ -20,6 +20,7 @@ Four live threads: **Dec 15 unlock T-3 compensation implications**, **proactive-
 ### c. The compensation-band discovery window
 - **EDGAR Form 4 filings** post-Dec 15 will show **first non-executive insider sales** by name and dollar amount. These are the granular data points that triangulate actual L4 / L5 / L6 FDE compensation.
 - **The move**: set up an **EDGAR alert for Form 4 filings tagged ANT** (free, just needs a SEC.gov account). Expect 10-50 relevant filings in the Dec 15-22 window. Any filing by a non-NEO insider selling $500K+ is a data point for comp-band triangulation.
+- **Also on the calendar: Dec 21 Nasdaq-100 Fast Entry inclusion.** Per [`2026-12-11` §3](../2026-12-11/01-big-lab-moves.md#3-nasdaq-100-inclusion), JPMorgan estimates **~$12.7B in forced passive demand** that lands inside the first-tranche-unlock window. **Recruiters now treat Dec 21 as the point at which an Anthropic hire is "treasury-liquid-equivalent" for comp-band disclosure** — offers extended Dec 21+ can be anchored to intraday ANT price in negotiation, which is a meaningful operational change independent of the actual price level.
 
 **Why it matters — three lenses.**
 

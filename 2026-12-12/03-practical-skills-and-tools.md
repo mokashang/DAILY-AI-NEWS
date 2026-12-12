@@ -131,7 +131,7 @@ Still roughly 2-3 hours of work. **If you've shipped both this and the async-too
 
 ## 6. Tooling updates worth knowing
 
-- **Claude Code**: continues to receive point-releases (2.1.33x series carried from re:Invent week). Pin a specific version in `package.json` or `pyproject.toml` if you have an active repo — the agent-protocol handshake changed in mid-November and some older scripts break silently.
+- **Claude Code**: **current stable is 2.1.336 (shipped Dec 3)** per [`2026-12-11` §8](../2026-12-11/00-tldr.md). 2.1.334→2.1.336 adds **admin-managed hooks + status lines** (enterprise policy knob), a new **Bedrock sign-in flow** that deletes 4 env vars, faster subagent starts, and REVIEW.md support in local `/code-review`. **Breaking change in 2.1.333**: some `--allowedTools` / `--tools` multi-value usages now stall at launch — read release notes before upgrading in CI.
 - **`llm` CLI** (Simon Willison): latest version adds direct support for the async-tool pattern via `--async` flag. One-line change for existing agent scripts.
 - **MCP ecosystem**: Skills-over-MCP (see [`2026-12-01`](../2026-12-01/)) now has three published skills in the public registry. If you were planning to ship a skill this month, **be first-mover in your niche** — the registry is small enough that being the only `pdf-ingest-for-legal` skill wins search by default.
 

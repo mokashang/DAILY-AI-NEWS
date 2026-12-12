@@ -83,21 +83,26 @@ The week's Anthropic-side releases form a coherent pattern: **Monday** tightened
 
 ## 4. ANT post-IPO: T-3 to the Dec 15 first-tranche unlock {#4-ant-t-minus-3}
 
-**What happened (status check, not a news event).** Anthropic (**NASDAQ: ANT**) sits three trading days from the **Dec 15, 2026 first-tranche lockup unlock** (~303M shares, ~16% of float). Recap of the first 24 days of public trading:
+**What happened (status check, not a news event).** Anthropic (**NASDAQ: ANT**) sits three trading days from the **Dec 15, 2026 first-tranche lockup unlock** (~303M shares, split **174M Class A + 129M Class N**, across **23 staggered release dates — not a single cliff** per [`2026-12-11` §2](../2026-12-11/01-big-lab-moves.md#2-dec-15-unlock)). Recap of the first 24 days of public trading:
 
 | Date | Event | Approx price |
 |---|---|---|
 | Nov 18 | IPO priced | $83 |
 | Nov 19 | Day-1 open / close | $111.50 / $97.17 |
 | Nov 25 | Weakness low | $81.90 |
-| Nov 27 | Recovery | ~$92 |
-| Dec 5 (Fri) | Week-2 close | ~$88 |
-| Dec 11 (Fri) | Pre-unlock close | ~$90 (aggregator triangulation) |
-| **Dec 15 (Tue)** | **First-tranche unlock** | **?** |
+| Dec 3 | Nasdaq GlobeNewswire: Dec 21 Fast Entry inclusion confirmed | |
+| Dec 7 (Sun) | Amodei X post: "truly global verifiable pause with China" — odds "very low" | |
+| Dec 10 (Thu) | -8.2% day on Amodei post + Nvidia 10-Q delay + Nscale datacenter-pause rumor | ~$115.68 |
+| Dec 11 (Fri) | Nasdaq-100 annual reconstitution list published after-market | ~$116-$120 |
+| **Dec 15 (Tue)** | **First-tranche unlock (~303M shares)** | **?** |
+| **Dec 21 (Mon)** | **Nasdaq-100 Fast Entry effective pre-market** | **?** |
+| Jan 5 (Mon) | Second tranche ~303M shares | |
+| Jan 19 (Mon) | Third tranche ~354M shares | |
+| ~Feb (TBA) | FY2026 earnings + the ~1.7B-share block clears two days after | |
 
-**Three things that will move the price next week.**
-1. **Supply absorption.** Historical IPO precedent on first-tranche unlocks: passive-index + short-interest flows absorb 60–70% of the overhang in the first two sessions; the rest trickles through week 2. Dec 15 Tuesday open will be the test.
-2. **Nasdaq 100 inclusion decision.** Expected late December. Index inclusion drives 1–2% of float of passive demand in the 5 trading days after effective date, which **partially offsets** the lockup supply. If Nasdaq confirms inclusion *before* Dec 15 open, the unlock is a muted event. If after, the gap widens.
+**Three things that will move the price in the next 10 trading days.**
+1. **Supply absorption.** Historical IPO precedent on first-tranche unlocks: passive-index + short-interest flows absorb 60–70% of the overhang in the first two sessions; the rest trickles through week 2. Dec 15 Tuesday open will be the test. The 23-staggered-date structure (vs. single cliff) **spreads the technical pressure into early January** rather than concentrating it on Dec 15.
+2. **Nasdaq-100 Fast Entry (Dec 21).** Confirmed by Nasdaq's Dec 3 GlobeNewswire; the annual-reconstitution list published after-market Dec 11. **JPMorgan pegs forced passive demand at ~$12.7B** — enough to absorb a meaningful fraction of the Dec 15 unlock supply. The two events now overlap inside one 5-trading-day window, which is **unusual structure and a first-in-public-markets test case** for frontier-lab-stock liquidity management.
 3. **Insider public sales.** The first **Form 4 filings tagged ANT** post-unlock will land between Dec 15 close and Dec 20. Track **EDGAR directly, not aggregators** — lag can be 48h on Form 4 feeds. The named executives already permitted to sell under the Day-1 10% carveout have been doing so in small volumes; the real signal is **first non-founder VP-level sales > $1M**.
 
 **What is *not* changing on Dec 15.**
@@ -110,6 +115,6 @@ The week's Anthropic-side releases form a coherent pattern: **Monday** tightened
 - **Startup.** **Early-employee liquidity window opens Tuesday.** Anthropic has ~7,500 employees of whom the first 2,000-ish are in-the-money at any current public-market price. The first post-unlock "I'm starting a new company" posts will land **Jan 5-20, 2027** at the earliest. If you're seed-stage looking for founding engineers, your sourcing window opens **early January**.
 - **Insight.** **Post-lockup trading pattern is the first real test of frontier-lab stock as an asset class.** Thesis: frontier-lab stocks will trade **more like biotechs** (binary clinical-trial dynamics around model releases) than **like SaaS** (predictable revenue multiples). The next 30 days will tell us whether the market has internalized this or is still pricing ANT like a high-growth SaaS. **Specific signal: if ANT trades sideways post-unlock on strong revenue beats but spikes on a Claude 5.6 release note, the biotech-analogy has legs.**
 
-→ Cross-link: thread continues from [`2026-12-02` §3](../2026-12-02/01-big-lab-moves.md#3-ant-post-ipo-weekone). **Next update: Dec 16 (T+1 to unlock)**.
+→ Cross-link: thread continues from [`2026-12-02` §3](../2026-12-02/01-big-lab-moves.md#3-ant-post-ipo-weekone) → [`2026-12-11` §§1-3](../2026-12-11/01-big-lab-moves.md) (Amodei pause-post, 23-staggered-date unlock structure, Dec 21 Fast Entry). **Next update: Dec 16 (T+1 to unlock)**.
 
 ---

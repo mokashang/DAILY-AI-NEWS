@@ -4,7 +4,24 @@ Open threads that span multiple days — so nothing drops between editions.
 
 Status legend: 🟢 confirmed/closed · 🟡 active/developing · 🔴 stalled · ⚪ rumor
 
-Last updated: **2026-05-22**
+Last updated: **2026-12-16**
+
+---
+
+## 🔴 Live threads — Dec 2026 (added / updated 2026-12-16)
+
+| Thread | Status | Last move | Watching for |
+|---|---|---|---|
+| **ANT post-IPO supply/demand clock** | 🟡 | **2026-12-15:** First-tranche unlock (303M shares / ~$35B) absorbed with stock +3.3% to +5% ($127–130). 2.5–3σ departure from historical lockup-day mean (−1.8%). Index-buyer bid pre-pricing Dec 21 inclusion. | **Dec 21** Nasdaq-100 inclusion (JPM: $12.7B passive bid = 103M shares); **Jan 5** 2nd tranche (~200M); **Jan 19** 3rd (~150M); **Feb 2** 4th (~150M); **May 18, 2027** founder tranche (~1.1B). Feb 2–Feb 15 = structural supply-overwhelms-demand window |
+| **"Fable Next" model dogfood** | ⚪ | **2026-12-15:** Yahoo Finance reports Claude Code users granted early access to unannounced Anthropic model; stock +2% intraday. No changelog entry. | Anthropic official changelog / release-notes posting; first API `/v1/models` endpoint diff; benchmark numbers. Projected: late-Dec / early-Jan GA |
+| **Anthropic cryptanalysis policy enforcement** | 🟢 | **2026-12-08:** Live on Opus 5.5 / Fable 5.2 / Mythos 5.2. Applies to all customers incl. Cyber Verification Program. <0.006% of Opus sessions touched. | Which CVP participant publishes first "we had to adjust our pentest workflow" writeup; next capability-class restriction (bio? cyber-offensive?); `/feedback` category stats |
+| **OpenAI "no fully-automated AI development" commitment** | 🟡 | **2026-12-14:** OpenAI blog post rules out fully-automated AI development. Explicit continuation of Sept 7 Altman/Pachocki post. | Which state AG files next after Dec 16 WaPo wire; California AG filing would be escalation; whether OpenAI's own Preparedness Framework gets concrete enforcement timeline |
+| **State AG + advocacy AI litigation** | 🟡 | **2026-12-16:** WaPo wire — states accuse OpenAI/Anthropic/Google/Meta/SpaceX of reckless AI development. Florida AG (June), 8-state coalition (Nov), Nov 12 SF advocacy coalition. | CA AG filing; which lab settles first; precedent for capability-class injunctions |
+| **MSFT 60K buyout destination tracking** | 🟡 | **2026-12-09:** US VSP deadline closed. Dec 31 exits. Projected ~3,000 engineers to market. Andreou "1000% all in" quote. | Mid-Jan LinkedIn "Started a new position" posts (target 300–500); late-Jan uptake-rate confirmation; Feb–Mar founder-conversion signal (YC W27 cohort, pre-seed rounds) |
+| **AI Policy / Trust-Safety Engineer titled role** | 🟡 | **2026-12-16:** Precipitated by Dec 8 cryptanalysis policy + state-AG pressure. $200–280K base / $150–300K equity L4. | 20–40 new reqs projected across Anthropic / OpenAI / DeepMind / Meta / xAI by March; first "AI capability-class classifier engineer" job title explicit on LinkedIn |
+| **ANT options-chain live (Dec 21)** | 🟡 | **2026-12-21 (projected):** Options chain goes live on IBKR / Fidelity / Schwab / Robinhood with Nasdaq-100 inclusion. | First ATM-IV reading; 180-day forward strike; implied forward vs spot gap (expect 15–25% at current vol) |
+| **Dec 2026 AI funding tally** | 🟡 | **2026-12-15 partial:** ~$1.3B confirmed + ~$6B indicated (Cursor $1B at $27B still in talks; Shield AI $5B follow-on indicated; Aries Global $500M closed). | Year-end total vs ~$17B November; 2026 full-year running near $85B (Sacra + CB Insights) |
+| **Open-weight vs closed-frontier gap** | 🟢 | **2026-12-14:** 5-point gap holds for 4th consecutive monthly reading (Kimi K3 60 / Qwen 3.8 58 / closed 63). Longest stable interval since AA tracking began. | H1 2027 Trainium-3-scale compute deployment effect; whether gap widens as proprietary infra matures |
 
 ---
 

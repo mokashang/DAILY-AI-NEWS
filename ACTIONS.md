@@ -4,13 +4,66 @@ Pulled out of WATCHLIST.md so that "what am I supposed to do this week" lives in
 
 Status legend: ⚪ open · 🟡 in progress · 🟢 done · 🔴 dropped (with reason)
 
-Last updated: **2026-11-25**
+Last updated: **2026-12-16**
 
 ---
 
-## This week (Nov 24 – Nov 30) — ANT post-IPO + Thanksgiving-window apps
+## This week (Dec 14 – Dec 21) — Dec 15 ANT unlock cleared; Dec 21 Nasdaq-100 inclusion incoming
 
-### Today (Tuesday Nov 25) — 24 hours before the Thanksgiving dark period
+### Today (Wednesday Dec 16)
+
+| Status | Action | Due | Source |
+|---|---|---|---|
+| ⚪ | **Draft 180-word ANT-unlock interview soundbite** (use Dec 15 absorbed $35B unlock + Dec 21 passive-bid math; save as `interview-prep/ant-lockup-soundbite.md`) | Today, 25 min | [2026-12-16/00 One-Thing](./2026-12-16/00-tldr.md) |
+| ⚪ | Add Dec 21 options-chain-live + Fable Next changelog poll to personal cron | 15 min | [2026-12-16/03 §2–§3](./2026-12-16/03-practical-skills-and-tools.md) |
+| ⚪ | Scan HN "Who's hiring Dec 2026" for "trust & safety engineer / policy engineer / preparedness engineer" | 30 min | [2026-12-16/05 §3](./2026-12-16/05-career-and-startup.md#3-ai-policy-engineer) |
+
+### Thursday Dec 17 — Policy-engineer artifact day
+
+| Status | Action | Due | Source |
+|---|---|---|---|
+| ⚪ | **Ship `cryptanalysis-feedback.js` hook** (the 10-line `/feedback`-wrapper for Claude Code, Dec 8 policy artifact) | Thu | [2026-12-16/03 §1](./2026-12-16/03-practical-skills-and-tools.md#1-cryptanalysis-feedback) |
+| ⚪ | **Write 500-word blog post: "Participating in Anthropic's Capability-Class Classifier Through /feedback"** — the entry artifact for trust-safety policy engineer reqs | Thu | [2026-12-16/03 §1](./2026-12-16/03-practical-skills-and-tools.md#1-cryptanalysis-feedback) |
+
+### Friday Dec 18 — First trust-safety / policy-engineer application
+
+| Status | Action | Due | Source |
+|---|---|---|---|
+| ⚪ | **Apply to 1 trust-safety / policy-engineer req at Anthropic, OpenAI, or Google DeepMind** (reference the Dec 17 writeup in your cover letter) | Fri | [2026-12-16/05 §3](./2026-12-16/05-career-and-startup.md#3-ai-policy-engineer) |
+| ⚪ | Scan 2 more FDE reqs that reference "Bedrock" or "AWS AI Factories" (Q1 2027 clearing roles) | Fri | [2026-12-02/05 §3](./2026-12-02/05-career-and-startup.md#3-ai-sales-eng) |
+
+### Weekend Dec 19–20 — Ship window
+
+| Status | Action | Due | Source |
+|---|---|---|---|
+| ⚪ | **Ship 60-line Bedrock cost-header logger** (carryover from Dec 2 if not yet shipped) — pushes to GitHub w/ 2-paragraph README | Sat | [2026-12-02/03 §3](../2026-12-02/03-practical-skills-and-tools.md#3-ship-this-week) |
+| ⚪ | **Ship 40-line Fable release-cadence watcher** (polls `/v1/models`, emails on diff; catches Fable Next the moment it lands) | Sat / Sun | [2026-12-16/03 §3](./2026-12-16/03-practical-skills-and-tools.md#3-ship-this-week) |
+| ⚪ | Post both artifacts on X / LinkedIn with tags `#claude #bedrock #anthropic` | Sun PM | [2026-12-16/03](./2026-12-16/03-practical-skills-and-tools.md) |
+
+### Monday Dec 21 — Nasdaq-100 inclusion day
+
+| Status | Action | Due | Source |
+|---|---|---|---|
+| ⚪ | **Run ANT options-chain Python script at market close** — log first forward-strike data point; archive opening-tick price for comp-negotiation reference | Mon ~10 ET + ~16 ET | [2026-12-16/03 §2](./2026-12-16/03-practical-skills-and-tools.md#2-ant-options) |
+| ⚪ | Watch passive-bid flow on QQQ volume vs normal; note Nasdaq-100 effective-date behavior | Mon | [2026-12-16/01 §2](./2026-12-16/01-big-lab-moves.md#2-nasdaq-100-inclusion) |
+
+### Between now and Dec 31 — Ex-Anthropic / ex-MSFT outreach
+
+| Status | Action | Due | Source |
+|---|---|---|---|
+| ⚪ | **Email 3 ex-Anthropic contacts about January coffee chats** (angel / pre-seed / founding-engineer leads; Dec-15 lockup-cleared non-founder employees are now first-time-liquid) | Dec 31 | [2026-12-16/05 §2](./2026-12-16/05-career-and-startup.md#2-fde-comp-dec21) |
+| ⚪ | Watch LinkedIn for first ex-MSFT "Started a new position" posts from Xbox / Windows / Copilot / Finance | Dec 31 → Jan 31 | [2026-12-16/05 §1](./2026-12-16/05-career-and-startup.md#1-msft-tracking) |
+
+---
+
+## Earlier (historical — Nov 10–16)
+
+<details>
+<summary>Prior weeks' actions (click to expand)</summary>
+
+### Nov 24 – Nov 30 window — ANT post-IPO + Thanksgiving-window apps
+
+#### (Tuesday Nov 25) — 24 hours before the Thanksgiving dark period
 
 | Status | Action | Due | Source |
 |---|---|---|---|
@@ -614,6 +667,8 @@ Pick ONE wedge (⚪ unfunded in [2026-10-04/05 §4](./2026-10-04/05-career-and-s
 | Status | Action | Done date | Notes |
 |---|---|---|---|
 | 🟢 | Ship the 30-line model-routing shim + 5-case eval suite | 2026-09 week | Baseline router — now extend with Sol + Temporal |
+
+</details>
 
 ---
 

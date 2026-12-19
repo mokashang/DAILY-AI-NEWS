@@ -4,19 +4,54 @@ Pulled out of WATCHLIST.md so that "what am I supposed to do this week" lives in
 
 Status legend: ⚪ open · 🟡 in progress · 🟢 done · 🔴 dropped (with reason)
 
-Last updated: **2026-12-16**
+Last updated: **2026-12-19**
 
 ---
 
-## This week (Dec 14 – Dec 21) — Dec 15 ANT unlock cleared; Dec 21 Nasdaq-100 inclusion incoming
+## This week (Dec 14 – Dec 21) — Dec 15 ANT unlock cleared; **Dec 18 pretraining-safeguards policy; Dec 21 Nasdaq-100 inclusion incoming**
 
-### Today (Wednesday Dec 16)
+### Today (Saturday Dec 19) — Weekend-essay publish prep
 
 | Status | Action | Due | Source |
 |---|---|---|---|
-| ⚪ | **Draft 180-word ANT-unlock interview soundbite** (use Dec 15 absorbed $35B unlock + Dec 21 passive-bid math; save as `interview-prep/ant-lockup-soundbite.md`) | Today, 25 min | [2026-12-16/00 One-Thing](./2026-12-16/00-tldr.md) |
-| ⚪ | Add Dec 21 options-chain-live + Fable Next changelog poll to personal cron | 15 min | [2026-12-16/03 §2–§3](./2026-12-16/03-practical-skills-and-tools.md) |
-| ⚪ | Scan HN "Who's hiring Dec 2026" for "trust & safety engineer / policy engineer / preparedness engineer" | 30 min | [2026-12-16/05 §3](./2026-12-16/05-career-and-startup.md#3-ai-policy-engineer) |
+| ⚪ | **Draft ~500-word analysis essay "Anthropic's Dec 18 pretraining refusal is a moat, not a safety policy"** (outline in [2026-12-19/03 §3](./2026-12-19/03-practical-skills-and-tools.md#3-weekend-essay); finish first draft tonight) | Today, 90 min | [2026-12-19/00 One-Thing](./2026-12-19/00-tldr.md) |
+| ⚪ | **Rewrite CV research-interests paragraph** (swap pretraining-efficiency → interpretability / eval / scalable oversight / mechanistic analysis; template in [2026-12-19/05 §1](./2026-12-19/05-career-and-startup.md#1-research-lane-shift)) | Today, 30 min | [2026-12-19/05 §1](./2026-12-19/05-career-and-startup.md#1-research-lane-shift) |
+| ⚪ | **Install Quick Write desktop dictation + benchmark 3 workflows** (cover letter / LinkedIn outreach / lecture notes); record 60-sec screen capture; post to X tagging @AnthropicAI | Today, 45 min | [2026-12-19/03 §1](./2026-12-19/03-practical-skills-and-tools.md#1-quick-write-this-weekend) |
+
+### Sunday Dec 20 — Publish day
+
+| Status | Action | Due | Source |
+|---|---|---|---|
+| ⚪ | **Publish the ~500-word Anthropic Dec 18 safeguards essay at 10am PT.** X/Bluesky thread + Anthropic Dev Discord + r/MachineLearning + Hacker News. **Stop at 2pm PT.** | Sun 10am–2pm PT | [2026-12-19/05 §4](./2026-12-19/05-career-and-startup.md#4-sunday-publish-protocol) |
+| ⚪ | Prepare 3–5 target Anthropic / Gemini-adjacent applications for Mon Dec 21 morning submission | Sun 5pm PT | [2026-12-19/05 §1](./2026-12-19/05-career-and-startup.md#1-research-lane-shift) |
+
+### Monday Dec 21 — ANT Nasdaq-100 inclusion day
+
+| Status | Action | Due | Source |
+|---|---|---|---|
+| ⚪ | **Watch ANT Nasdaq-100 open at 9:30 ET.** Log opening tick + first-hour volume vs. 20-day avg. | Mon 9:30–10:30 ET | [2026-12-19/01 §2](./2026-12-19/01-big-lab-moves.md#2-nasdaq100-weekend) |
+| ⚪ | **Submit 3–5 Anthropic / adjacent applications before 2pm ET** (index-inclusion visibility spike produces 24-hr hiring-pipeline peak) | Mon by 2pm ET | [2026-12-19/05 §1](./2026-12-19/05-career-and-startup.md#1-research-lane-shift) |
+| ⚪ | Run ANT options-chain Python script at market close; log first forward-strike data point | Mon ~16 ET | [2026-12-16/03 §2](./2026-12-16/03-practical-skills-and-tools.md#2-ant-options) |
+
+### Tue Dec 22 → Fri Dec 26 — Pre-holiday cold-outreach window
+
+| Status | Action | Due | Source |
+|---|---|---|---|
+| ⚪ | **One cold-outreach LinkedIn / email per weekday** to Anthropic Research Engineer (Science) / Applied Scientist (Safety) / Interpretability team contacts. **Reference your Sunday essay in each.** Pre-holiday window = highest reply-rate of year. | Tue–Fri | [2026-12-19/05 §4](./2026-12-19/05-career-and-startup.md#4-sunday-publish-protocol) |
+
+### Weekend Dec 26–27 — Interpretability reading
+
+| Status | Action | Due | Source |
+|---|---|---|---|
+| ⚪ | Read 2 of the 5 interpretability papers (Transformer Circuits, Toy Models of Superposition, Scaling Monosemanticity, Weak-to-Strong, Debate); write 500-word synthesis | Sun Dec 27 | [2026-12-19/04 §3](./2026-12-19/04-research-progress.md#3-weekend-reading) |
+
+### Carryover from prior editions
+
+| Status | Action | Due | Source |
+|---|---|---|---|
+| ⚪ | **Build one Claude Code hook + publish as gist** (`PreToolUse` blocker for `rm -rf` example in 2026-12-19/03 §2) | This week | [2026-12-19/03 §2](./2026-12-19/03-practical-skills-and-tools.md#2-claude-code-2136) |
+| ⚪ | **Draft 180-word ANT-unlock interview soundbite** (carryover from Dec 16) | This week | [2026-12-16/00](./2026-12-16/00-tldr.md) |
+| ⚪ | **Ship 60-line Bedrock cost-header logger** (carryover from Dec 2) | This week | [2026-12-02/03 §3](./2026-12-02/03-practical-skills-and-tools.md#3-ship-this-week) |
 
 ### Thursday Dec 17 — Policy-engineer artifact day
 

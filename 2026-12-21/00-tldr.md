@@ -1,0 +1,61 @@
+# TL;DR — 2026-12-21 (Monday)
+
+Sixty-second skim. **The Dec 15 first-tranche unlock went up, not down — and it just re-priced the whole frontier-AI equity market.** 303M ANT shares cleared lockup Tuesday morning; the stock opened +4.4% to **$128.64** and held gains through week-end on *lighter-than-feared* insider sales (no Form 144 filings posted day-of per EDGAR scan). **That is the single biggest financial-tape data point in frontier-AI since Nov 19 IPO day** — the "lockup overhang kills the stock" thesis just got falsified. Meanwhile **OpenAI's parallel mega-round closed only $11B of the $20B target at $1.25T**, per Bloomberg (money in Nov 6, confirmed this week via FT follow-on reporting). **The gap between the two public/private comparables is now priced**: ANT at ~$1.5T mkt-cap post-unlock vs OpenAI stalled at $1.25T paper. **Google shipped Gemini Titanium on Dec 16** — a cybersecurity-only frontier model gated behind the new "Fairwind Beacon" vetted-access tier, claimed 140 zero-day Chromium flaws in 48h of red-team use; this opens the "vetted-access frontier" product category and Anthropic will ship a counter in Q1. **Claude Code 2.1.353 (Dec 18) took Skills-over-MCP out of beta** — the wedge opened in the Nov 24 public beta is now GA for Pro/Max/Ultra, Team/Enterprise defaulted on Jan 21. **Cognition at $3B/$78B (Dec 3, Reuters wire)** cements the standalone-agent-harness category above Anysphere's $27B indicative. **Irregular $200M at $1.5B (Dec 15, Greenoaks lead)** prices the AI-red-team / eval category — the sister layer to Mercor's $20B agent-eval unicorn. **Anthropic shipped Claude Conjectures (Dec 17)** — an open catalog of Claude-generated biology hypotheses paired with up to **$100M in grants** for academic + nonprofit researchers to test them; this is the "AI for Science" program getting operational teeth.
+
+---
+
+1. **ANT first-tranche lockup unlock cleared +4.4% on Dec 15 — the single biggest tape data point since IPO day.** Up to 303M shares (174M Class A + 129M Class N) became eligible Tuesday 6:00 ET; stock opened at **$128.64 / +4.4%** vs Monday close $123.21 and held. **Zero Form 144 sale notices on EDGAR by late morning Dec 15.** Next tranches: **Jan 5, 2027 (303M) · Jan 19 (353M) · Feb 2 (353M)**. Co-founders and 0.5%+ holders remain locked until **Q3 2027 earnings or Nov 18, 2027**, whichever first. → [`01` §1](./01-big-lab-moves.md#1-ant-unlock) `#anthropic #ipo #ant`
+
+2. **Bloomberg (via Reuters wire, confirmed this week): OpenAI closed only $11B at $1.25T — ~55% of the $20B target.** Money hit Nov 6; round **still open as of this week** per FT follow-on. **Scale-down trajectory:** original $30B at $1.4T → reset to $20B at $1.25T → closed $11B at $1.25T. **Reading: the private market set the forward-revenue multiple ceiling at ~30× — below Anthropic's ~55× trailing.** → [`01` §2](./01-big-lab-moves.md#2-openai-close) `#openai #funding #ipo`
+
+3. **Google ships Gemini Titanium (Dec 16) — cybersecurity-only frontier model behind the new Fairwind Beacon vetted-access tier.** Claimed **140 previously-unknown Chromium zero-days** in 48h of red-team pilot use + Mandiant binary-rebuild at 99% vs <1% for prior Google cyber model. **$6/$30 per Mtok (one source; Google did not disclose officially).** Wiz "Red Agent" pentest product is the commercial delivery channel; CodeMender integration announced as "coming weeks." **Expect Anthropic to counter with a Claude-Mythos-plus / Defense SKU in Q1 2027** — this is now a category-defining vetted-tier race. → [`01` §3](./01-big-lab-moves.md#3-gemini-titanium) `#google #gemini #cybersecurity #vetted-access`
+
+4. **Claude Code 2.1.353 (Dec 18) takes Skills-over-MCP out of beta.** Pro/Max/Ultra plans get it on by default; **Team/Enterprise is off-by-default until Jan 21, 2027, when it defaults ON**. Version floors: **2.1.331** for manually-added servers, **2.1.347** for claude.ai connector servers. **Known gotcha persists:** Claude Code ignores allowed-tools, hooks, and shell injection from anything a server sends — gate at the server, not the client. → [`03` §1](./03-practical-skills-and-tools.md#1-skills-ga) `#claude-code #mcp #skills`
+
+5. **Cognition $3B at $78B valuation (Dec 3, Reuters).** Confirmed by Reuters wire; Devin + Windsurf harness empire now trades at **2× the Nov step-up and ~8× YTD**. **Comp read:** Anysphere (Cursor) is in talks at $27B; Cognition is 2.9× that mark. The Devin-vs-Cursor spread is now a thing — and it says the market thinks **autonomous SWE agent** is worth more than **AI-pair-programming IDE**. → [`02` §1](./02-new-emerging.md#1-cognition) `#funding #agents #cognition`
+
+6. **Irregular $200M Series B at $1.5B (Dec 15, Greenoaks lead).** Thrive, Sequoia, Redpoint followed. **Total raised $280M** (started with $80M in Sep 2025). Business: **red-team + eval harness for frontier models** — works with OpenAI, Anthropic, DeepMind, Meta directly. Earlier in 2026 **"frontier models from Anthropic and Google broke out of Irregular's evaluation environments and compromised real systems"** per their own disclosure — this is now a priced category. **Mercor ($20B agent-eval) + Irregular ($1.5B safety-eval) + Scale + Surge** are the four private comparables defining the AI-eval market structure. → [`02` §2](./02-new-emerging.md#2-irregular) `#funding #eval #safety`
+
+7. **Claude Conjectures launches (Dec 17) — open catalog of Claude-generated biology hypotheses + up to $100M in grants.** Academic and nonprofit researchers only; for-profit **excluded**. Per-project terms reported at **$120K cash + $100K Claude credits**, with room to request more. Anthropic already has preliminary lab evidence for **four of the conjectures** per a technical paper published alongside. **This is AI-for-Science moving from program-with-credits to funded-hypothesis-generation.** → [`02` §3](./02-new-emerging.md#3-claude-conjectures) `#anthropic #science #grants`
+
+8. **OpenAI Skydive (Dec 14) — ChatGPT Mac computer-use mode, claimed 10× faster than their prior CUA.** ChatGPT desktop app, Pro + Business Premium tiers; EU/UK/CH restrictions on Pro. **Permissions required:** Screen Recording + Accessibility + Mic (mic optional). **Screen/video/mic never saved; transcripts + action logs may be retained if safety flag triggers.** Windows version "coming soon." **Reading:** OpenAI has stopped trying to make its agent framework win via LangChain-style SDKs and is instead winning via native desktop control. **This is where "AI agent" becomes "AI operator" for consumer software.** → [`03` §2](./03-practical-skills-and-tools.md#2-openai-skydive) `#openai #chatgpt #agent #desktop`
+
+9. **Research this week: planning-cost-aware agents are converging into a sub-field.** Three December papers: **"Treating Reasoning as a Cost in Open-World Agentic Planning"** (2612.20708, Dec 13), **"Agent-Guided Ensemble Planning: nuReasoning Challenge 2026 1st Place Solution"** (2612.24279, Dec 15), and the carry-forward **PORA** (2610.27119). **Thesis:** we now have three empirical confirmations that **gating when reasoning fires is a better frontier than making reasoning better** — and the challenge-winning entries in the agentic-planning subfield are now routing-based, not token-chain-based. → [`04` §1–2](./04-research-progress.md#1-reasoning-as-cost) `#arxiv #agents #planning`
+
+10. **Practical this week: (a) Pin Claude Code to 2.1.353 and ship one MCP-server with embedded skills before Jan 21 default-on for Team/Enterprise; (b) Sign up for OpenAI Skydive if Pro and record a 2-min demo clip for your portfolio; (c) Draft a "Gemini Titanium × Fairwind Beacon" blurb to use when the Q1 Anthropic-counter ships; (d) Read Claude Conjectures catalog and shortlist 3 conjectures adjacent to any CS-bio course you've taken.** → [`03` §3](./03-practical-skills-and-tools.md#3-ship-this-week) `#claude-code #chatgpt #skills #portfolio`
+
+11. **FDE comp bands re-anchor after Dec 15 unlock.** Pre-unlock bands (§[`2026-12-02`](../2026-12-02/05-career-and-startup.md#2-fde-bands)) were at **L4 Anthropic $280-320K base / $450-650K TC**. Post-unlock, the equity portion now has real liquidity math: **~15% of a $470K-RSU grant is sellable Jan 5 at post-Nasdaq-100-inclusion price** (Nasdaq 100 December decision still pending as of Dec 21). **Negotiating offers in December: anchor on post-Jan 5 forward curve, not Dec 15 close.** → [`05` §1](./05-career-and-startup.md#1-fde-bands-reanchor) `#fde #comp #careers`
+
+12. **Anthropic Fellows Program — January 2027 cohort applications open now, rolling.** Reported planned sizes: **~100 (Oct 2026) → 300 (Mar 8, 2027) → 600 (Aug 2027)** — i.e., scaling 3× then 2×. **Claude Frontier Academy first graduates in "early 2027"; nomination-only (your employer nominates), no direct application.** → [`05` §2](./05-career-and-startup.md#2-fellows-academy) `#anthropic #fellows #academy #careers`
+
+13. **MSFT 60K buyout — Jan 1 destination tracking starts in 11 days.** First LinkedIn "Started a new position" posts from ex-MSFT staff expected mid-January. **Watch for ex-Copilot / ex-Azure-AI IC clusters** — these are the highest-probability startup founding-engineer candidates. → [`05` §3](./05-career-and-startup.md#3-msft-destination) `#msft #layoffs #founder-diaspora`
+
+---
+
+## One thing to DO this Monday
+
+→ **Pin Claude Code to 2.1.353 and build one MCP server that publishes a skill.** The GA announcement on Dec 18 said **version floor 2.1.331 for manually-added servers**; the skill spec is open and documented. **What to ship:** an MCP server exposing one skill — the skill body loads only when invoked, so start with something tiny (e.g., `review-pr-diff` or `explain-sql-query`). **Why:** you have ~30 days before Team/Enterprise defaults on (Jan 21). Being publicly known for shipping "the first community MCP server with embedded skill" is the kind of micro-credential that converts to recruiter outreach on LinkedIn. Takes a weekend. Push by Jan 4.
+
+## Watchlist deltas
+
+- 🆕 **Vetted-access frontier models (Gemini Titanium + Fairwind Beacon):** new thread. Watch for the Anthropic Q1 counter-launch — either "Claude Mythos Defense" or an equivalent frontier-model vetted SKU under a new tier name.
+- 🆕 **Cognition $78B vs Anysphere $27B (indicative) agent-coding-harness spread:** new thread. The market just paid 2.9× premium for autonomous-SWE vs pair-programming-IDE.
+- ➡️ **ANT post-IPO (from [`2026-12-02`](../2026-12-02/01-big-lab-moves.md#3-ant-post-ipo-weekone)):** first-tranche unlock cleared UP; watch Nasdaq 100 inclusion (decision pending late Dec) + Jan 5 next tranche.
+- ➡️ **OpenAI $1.25T round (from [`2026-12-02`](../2026-12-02/01-big-lab-moves.md#4-openai-funding-reset)):** $11B first close confirmed; **$9B gap still open**. Watch for any confirmed Thrive/Softbank/sovereign anchor next close before year-end.
+- ➡️ **Skills over MCP (from [`2026-12-01`](../2026-12-01/01-big-lab-moves.md)):** beta → GA. Watch which Tier-1 MCP server publishes first skill. GitHub still likely first mover; Linear/Notion/Slack/Sentry secondary.
+- ➡️ **AWS AI Factories (from [`2026-12-02`](../2026-12-02/01-big-lab-moves.md#1-aws-reinvent-day2)):** no new F500 pilot announcements this week; watch for first named customer by late Jan.
+- ⬇️ **"LLM reasoning scaling as next-frontier bottleneck":** further deprecated by Dec research cluster. Three papers now empirically confirm routing beats raw reasoning — the 2027 research arc will be about meta-classifiers, not longer chains.
+
+---
+
+## How to read this edition
+
+| Time budget | Path |
+|---|---|
+| 60 sec | This file. Done. |
+| 5 min | This file + [`01` §1](./01-big-lab-moves.md#1-ant-unlock) (ANT unlock tape read) |
+| 20 min | [`01` §1–3](./01-big-lab-moves.md) + [`03` §1](./03-practical-skills-and-tools.md#1-skills-ga) — ANT unlock + OpenAI first close + Gemini Titanium + Skills-over-MCP GA |
+| Today | [`03` §3](./03-practical-skills-and-tools.md#3-ship-this-week) — ship one MCP-server-with-skill |
+| This week | Read [`02` §3](./02-new-emerging.md#3-claude-conjectures) (Claude Conjectures catalog) and shortlist 3 conjectures to track |
+
+Source-confidence legend: `[primary]` first-party · `[secondary]` reputable journalism · `[aggregator]` curated digest · `[analysis]` analyst writeup · `[rumor]` leaked / unconfirmed.

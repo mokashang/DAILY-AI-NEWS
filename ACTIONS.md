@@ -4,9 +4,50 @@ Pulled out of WATCHLIST.md so that "what am I supposed to do this week" lives in
 
 Status legend: ⚪ open · 🟡 in progress · 🟢 done · 🔴 dropped (with reason)
 
-Last updated: **2026-11-14**
+Last updated: **2026-12-29**
 
 ---
+
+## This week (Dec 29 – Jan 4) — Year-end FDE apply window + MCP skill ship window
+
+### Today (Tuesday Dec 29)
+
+| Status | Action | Due | Source |
+|---|---|---|---|
+| ⚪ | **Scaffold one FastMCP server + one skill** (`grade-commit-message` or `summarize-pr` or `cost-tally`) | Today | [2026-12-29/03 §4](./2026-12-29/03-practical-skills-and-tools.md#4-ship-this-week) |
+| ⚪ | Open Databricks careers page; filter Forward Deployed / Resident Solutions / Field Engineering; pick 5 | Today | [2026-12-29/05 §1](./2026-12-29/05-career-and-startup.md#1-fde-index-dec) |
+| ⚪ | `claude --version` check; upgrade to 2.1.353+; try `claude mcp add --web` | 15 min | [2026-12-29/03 §1](./2026-12-29/03-practical-skills-and-tools.md#1-claude-code-2-1-353) |
+
+### Wed Dec 30 – Thu Dec 31
+
+| Status | Action | Due | Source |
+|---|---|---|---|
+| ⚪ | **Apply to 5 Databricks FDE roles** with portfolio link | Wed | [2026-12-29/05 §1](./2026-12-29/05-career-and-startup.md#1-fde-index-dec) |
+| ⚪ | Apply 1 Anthropic Solutions / FDE / Integration role (54 open) | Wed | [2026-12-29/05 §1](./2026-12-29/05-career-and-startup.md#1-fde-index-dec) |
+| ⚪ | Finish MCP server + SKILL.md + README + 20-second demo gif | Thu | [2026-12-29/03 §4](./2026-12-29/03-practical-skills-and-tools.md#4-ship-this-week) |
+| ⚪ | Commit per-parameter MCP deny rules in a `.claude/settings.json` to a public repo | Thu | [2026-12-29/03 §3](./2026-12-29/03-practical-skills-and-tools.md#3-per-param-deny-rule) |
+
+### Weekend of Jan 2–3 — Weekend ship window
+
+| Status | Action | Due | Source |
+|---|---|---|---|
+| ⚪ | **Push MCP skill server to GitHub with topics `claude-code mcp skills`** | Sat | [2026-12-29/03 §4](./2026-12-29/03-practical-skills-and-tools.md#4-ship-this-week) |
+| ⚪ | Add resume line: "Published public MCP skill server before Claude Code Team/Enterprise GA (Jan 21)" | Sat | [2026-12-29/03 §4](./2026-12-29/03-practical-skills-and-tools.md#4-ship-this-week) |
+| ⚪ | Skim arXiv **2612.11030** + **2611.13254** + **2610.30933**; write a 3-sentence summary of each | Sun | [2026-12-29/04 §2](./2026-12-29/04-research-progress.md#2-long-horizon-agents) |
+| ⚪ | Add "Sign in with Claude OAuth" to one existing portfolio artifact | Sun | [2026-12-29/03 §2](./2026-12-29/03-practical-skills-and-tools.md#2-sign-in-with-claude) |
+
+### Jan 4 reset
+
+| Status | Action | Due | Source |
+|---|---|---|---|
+| ⚪ | **Monthly AI-spend audit** (first-of-month ritual — see personal rules in ME.md) | Jan 4 | [ME.md](./ME.md) |
+| ⚪ | Pull Dec 2026 Ramp AI Index → re-rank apply shortlist | Jan 4 | [SOURCES.md](./SOURCES.md) |
+
+---
+
+## Archived weeks
+
+Earlier week-brackets (Nov 10 – Nov 16, etc.) follow below, retained for reference.
 
 ## This week (Nov 10 – Nov 16) — Anthropic IPO week + MSFT buyout window
 

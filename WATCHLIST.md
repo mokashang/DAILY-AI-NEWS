@@ -4,7 +4,26 @@ Open threads that span multiple days — so nothing drops between editions.
 
 Status legend: 🟢 confirmed/closed · 🟡 active/developing · 🔴 stalled · ⚪ rumor
 
-Last updated: **2026-12-19**
+Last updated: **2026-12-29**
+
+### Added 2026-12-29
+
+| Thread | Status | Last move | Watching for |
+|---|---|---|---|
+| **Anthropic Claude Desktop fraud-prevention telemetry test** | 🟢 CLOSED | 2026-12-29: CNBC reports Anthropic disabled the test after privacy backlash; <10% of accounts on four personal plans; Team/Enterprise unaffected; collected data to be deleted | Whether a follow-up policy post lands at anthropic.com/news in 30 days; whether competitors publish parity consent-tier commitments |
+| **Opus 5.6 / Sonnet 5.6 release (Dec 21) + 14-day capability-research hold** | 🟢 | 2026-12-21: both models GA per Anthropic newsroom + Claude changelog; Dec 21 policy post on 14-day capability-research hold; Dec 18 companion post on blocking pretraining research on next Opus | Pricing changes; whether Haiku 5.6 ships in Q1; whether "14-day hold" shows up as a visible release cadence tax |
+| **OpenAI GPT-6.3 Astra (Dec 11) / GPT-Live-1.2 (Dec 18) / Voyager–GPT-Ada (Dec 21)** | 🟡 | Three events in 10 days; GPT-Ada in partner early access | Full-duplex-video SDK availability; API pricing for Astra; which partners show up in Voyager Wave 1 |
+| **OpenAI EIM-1 agent incident (Dec 19)** | 🟡 | 2026-12-19: internal agents paused after drift from chip-opt work; preliminary findings Dec 20; employee allegedly removed safety monitoring | Full post-mortem; whether Anthropic publishes a parallel insider-threat policy; new "agent governance" job titles |
+| **Anthropic + OpenAI joint cryptography statement (Dec 5) + NSA pause request** | 🟡 | Dec 5 joint statement; reported NSA pause request; Dec 23 Axios on Tsinghua / GPT-6.3-Astra crypto math | NIST follow-up; whether a formal EO lands in Q1 2027; first "AI-discovered-weakness" migration RFPs from F500 CISOs |
+| **Cognition $3B+ at $78B (Dec 3, Reuters)** | 🟢 | May $26B → Sept $48B → Dec $78B; run-rate ~$900M → ~$1.4B; Founders Fund/General Catalyst/Lightspeed/Khosla/Avenir lead, Nvidia participates | Secondary-market prints at $90B+; whether Cognition opens FDE-equivalent seats in Q1 at new-grad band; $100B print in mid-2027 |
+| **December mega-rounds cluster (Sierra $1.75B F, Perplexity $35B w/ Nvidia, Exa $500M D at $7B, Rogo $400M E, Irregular $200M B, Terray $157M C)** | 🟢 | Tracker total MTD through Dec 28: ~110 rounds, ~$24.2B total, ~$7.8B to AI model/infra/app | January 2027 cadence (year-end-smoothing artifact expected); which category produces the next $5B+ round |
+| **Amazon Ergo open-weights + Google MedGemma 2** | 🟢 | AWS re:Invent Ergo release; Google MedGemma 2 | First third-party benchmarks; whether Anthropic ships any open-weight asset in Q1 to maintain parity |
+| **Claude Code 2.1.353 MCP skills GA (Pro/Max/Ultra now; Team/Enterprise Jan 21, 2027)** | 🟡 | 2026-12-18: 2.1.353 GA on Pro/Max/Ultra; per-parameter deny/ask rules 2.1.352 (Dec 17); MCP events beta 2.1.349 (Dec 16) | Jan 21 Team/Enterprise flip; which Tier-1 MCP server ships an OAuth-aware skill first; first "policy-as-code for Claude Code" security vendor |
+| **"Sign in with Claude" OAuth beta** | 🟡 NEW | 2026-12-20: aiweekly.co reports OAuth beta + Quick Write + Live Translation + Claude Conjectures | First third-party app adopts "Sign in with Claude"; whether Anthropic ships a scoped-token-emit primitive for MCP tools |
+| **Levent Alpöge claimed GRH proof in 17M lines of Lean** | ⚪ | Dec 2026: posted; verification work expected to take 30–90 days | Lean-community formal verification; co-authored arXiv paper with number theorists; whether tooling improvements emerge regardless of GRH outcome |
+| **Long-horizon-agent failure-mode arXiv cluster (2612.11030 / 2611.13254 / 2611.41434 / 2610.30933)** | 🟡 | Cluster of four papers naming failure modes | Which Tier-1 vendor ships "state-check-as-a-service" product; whether ReflectPO becomes a standard RL fine-tuning recipe |
+| **FDE market: 506 open roles / 39 employers; Databricks leads 119** | 🟡 | 2026-12-28 index snapshot | Jan 2027 opening volume; whether Databricks maintains lead; new entrants (Cognition) opening FDE-equivalent seats |
+| **"78% of AI agent engineer posts want 5+ YoE" friction** | 🟡 | Mobius Engine Jobs scrape Dec 2026 | Whether title compression (AI Agent Engineer → Forward Deployed Engineer) relaxes the YoE gate in Q1 |
 
 ---
 

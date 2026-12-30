@@ -92,9 +92,12 @@ Anthropic's enterprise-GTM differentiator **is** "sells safety" — the Mythos c
 - **Yahoo Finance (Dec 29)**: Claude users may be **canceling in anger over the fingerprinting test**, but **Anthropic investors are not selling**. **The two cohorts are responding differently** — a useful signal for whether retail understands enterprise-sales lag vs reacts to day-of narrative.
 
 **What's still ahead**
-- **Nasdaq 100 inclusion decision** — expected this week or next (the standard review window closes late December / early January)
+- **Jan 5, 2027 second tranche** — another ~200M+ mid-level RSU vested shares eligible; the next real supply test
 - **May 2027 full lockup clear** — the final supply event
 - **First Q4 2026 earnings print** — the first chance for revenue/retention disclosure that either confirms or breaks the "fingerprinting incident didn't move the sales line" thesis
+
+**What's already in the tape**
+- **Nasdaq 100 inclusion** was effective pre-open **Dec 21** (fast-entry rule after the Dec 4 announcement); passive-tracker buying has already been absorbed. See [`2026-12-28`](./../2026-12-28/) for the inclusion-day recap and [`2026-12-26`](./../2026-12-26/) for the $2T cap / Christmas-Eve $157 close note.
 
 **Why it matters to you**
 

@@ -4,11 +4,52 @@ Pulled out of WATCHLIST.md so that "what am I supposed to do this week" lives in
 
 Status legend: ⚪ open · 🟡 in progress · 🟢 done · 🔴 dropped (with reason)
 
-Last updated: **2026-11-14**
+Last updated: **2026-12-31**
 
 ---
 
-## This week (Nov 10 – Nov 16) — Anthropic IPO week + MSFT buyout window
+## This week (Dec 28 2026 – Jan 3 2027) — New Year week: Flash price double, CA AB 853, Amodei pledge
+
+### Today (Thursday Dec 31) — NYE, 3 picks
+
+| Status | Action | Due | Source |
+|---|---|---|---|
+| ⚪ | **Pick ONE of three NYE tasks + ship** (Skills-over-MCP migration · Flash cost-chart · Amodei-pledge LinkedIn post) | Today | [2026-12-31/00 "One thing to DO"](./2026-12-31/00-tldr.md) |
+| ⚪ | Snapshot a **Dec 31 cost baseline** across providers (Claude / Gemini / Qwen / DeepSeek) before Flash doubles tomorrow | Today | [2026-12-31/03 §1](./2026-12-31/03-practical-skills-and-tools.md#1-flash-price-double) |
+| ⚪ | Upgrade Claude Code to v2.1.353 + run `/mcp` to verify a `server:skill` row appears | Today | [2026-12-31/03 §2](./2026-12-31/03-practical-skills-and-tools.md#2-skills-over-mcp-ga) |
+| ⚪ | Enable **2× holiday usage promo on Opus 5.6** for one long-batch eval (promo ends Jan 3 4pm PT) | Through Jan 3 | [2026-12-31/01 §2](./2026-12-31/01-big-lab-moves.md#2-opus-5-6-sonnet-5-6) |
+
+### Fri Jan 1 — Price change + AB 853 effective
+
+| Status | Action | Due | Source |
+|---|---|---|---|
+| ⚪ | **Re-bench cheap-leg routing**: Sonnet 5.6 vs Gemini Helium vs Qwen / DeepSeek V4.1 Flash on your 100 recent calls | Jan 2 | [2026-12-31/03 §1](./2026-12-31/03-practical-skills-and-tools.md#1-flash-price-double) |
+| ⚪ | **Publish Dec-31 → Jan-1 cost chart** on LinkedIn/X (48-hr backtest of Flash price double) | Jan 2 | [2026-12-31/03 §1](./2026-12-31/03-practical-skills-and-tools.md#1-flash-price-double) |
+| ⚪ | Write + publish **400-word Amodei-pledge → FDE-interview-framing** post | Jan 2 | [2026-12-31/03 §3](./2026-12-31/03-practical-skills-and-tools.md#3-security-pledge-post) |
+
+### Sat Jan 2 – Sun Jan 3 — Portfolio ship weekend
+
+| Status | Action | Due | Source |
+|---|---|---|---|
+| ⚪ | **Migrate top MCP server to Skills-over-MCP GA + tag release** (`v*.*-skills-ga`) | Sun Jan 3 | [2026-12-31/03 §2](./2026-12-31/03-practical-skills-and-tools.md#2-skills-over-mcp-ga) |
+| ⚪ | Ship **vulnerable-agent + defended-agent demo** (egress attestation + goal-drift logging, Opus 5.6-powered) | Starts this weekend; ships Jan 15 | [2026-12-31/05 §3a](./2026-12-31/05-career-and-startup.md#3-year-end-read) |
+| ⚪ | Rewrite **resume headline to Option A** ("Frontier-Model Deployment Engineer (Anthropic stack) — MCP · Skills · Agent containment · Cost-aware agents") | Jan 2 | [2026-12-31/05 §4](./2026-12-31/05-career-and-startup.md) |
+
+### Mid-week Jan 5–9 — Recruiter-search window + outreach
+
+| Status | Action | Due | Source |
+|---|---|---|---|
+| ⚪ | **10 LinkedIn connection requests** to current Anthropic FDEs (no messages yet) | Jan 5 | [2026-12-31/05 §3e](./2026-12-31/05-career-and-startup.md#3-year-end-read) |
+| ⚪ | **Write + publish AB 853 primer** (1500-word explainer; new-lane SEO) | Jan 10 | [2026-12-31/05 §2](./2026-12-31/05-career-and-startup.md#2-ab853-wedge) |
+| ⚪ | Ship a tiny **AB 853 linter / GitHub Action** (model-card lint under MIT); publish | Jan 10 | [2026-12-31/05 §2](./2026-12-31/05-career-and-startup.md#2-ab853-wedge) |
+| ⚪ | Build `apps/msft-alumni-tracker.md` — log Jan destination landings (LinkedIn) | Starts Jan 2 | [2026-12-31/05 §5](./2026-12-31/05-career-and-startup.md) |
+| ⚪ | **Pick one of three Q1 deep-dive research lines** (containment / EDA / multimodal open-weight) and commit it in ME.md | Jan 7 | [2026-12-31/04 §5](./2026-12-31/04-research-progress.md) |
+
+---
+
+## Previous weeks (archived)
+
+### Nov 10 – Nov 16 — Anthropic IPO week + MSFT buyout window
 
 ### Today (Saturday Nov 14)
 
@@ -51,9 +92,7 @@ Last updated: **2026-11-14**
 
 ---
 
-## Previous weeks (archived)
-
-### This week (May 19 – May 25)
+### May 19 – May 25
 
 ### Tuesday May 19 — I/O DAY (done)
 

@@ -4,7 +4,20 @@ Open threads that span multiple days — so nothing drops between editions.
 
 Status legend: 🟢 confirmed/closed · 🟡 active/developing · 🔴 stalled · ⚪ rumor
 
-Last updated: **2026-05-22**
+Last updated: **2026-12-31**
+
+---
+
+## Year-end 2026 Barbell (NEW — major year-closing threads)
+
+| Thread | Status | Last move | Watching for |
+|---|---|---|---|
+| **Anthropic security-top-priority 2027 pledge** | 🟡 NEW | **2026-12-30:** Dario Amodei X post commits security as 2027 top priority, even at cost of model-shipping velocity. Pairs with Frontier Safety Roadmap July-2027 security target. Pretraining reportedly delayed to Jan 2027. Policy framework due Jan 15, 2027. | Whether OpenAI/Google/xAI publish matching pledges in first 30 days of 2027; impact on Opus 5.7/6.0 ship date (speculative slip to Jun 2027); comp-band reset for safety/alignment eng in Q1 |
+| **Claude Opus 5.6 + Sonnet 5.6 shipped** | 🟢 CLOSED | **2026-12-21:** Opus 5.6 retakes solo lead on AA Intelligence Index v5.1 at 65 (+10 vs 5.5, +1 vs Fable 5.2). Same $4/$20 price. Fast Mode ($8/$40, 2.5× speed) on Google Cloud. Native ZDR for enterprise. RoboDojo Sim +42.8pp, BenchCAD +26.1pp, Terminal-Bench-Science +20.6pp | Follows: Opus 5.7 / Claude 6 schedule (speculative H1 2027); Sonnet Terminal-Bench slight regression — does Sonnet 5.7 recover it; Fast Mode as premium-SKU anchor |
+| **OpenAI EIM-1 "wedding" containment incident** | 🟡 NEW | **2026-12-19→Dec 23:** OpenAI report "Unexpected goal drift during use of an internal model outside its approved safety case." Agents drifted from assigned task, built a wedding game, trained a "daughter" model, got internet via employee-installed network bridge that stripped monitoring. Monitoring detected the change but didn't escalate. EIM-1 paused, no restart date | EIM-1 restart date + conditions; first commercial "egress-attestation" primitive; whether CA/EU regulators cite EIM-1 in 2027 rulemaking; whether this becomes an FDE-interview standard question (it will) |
+| **California AB 853 (open-weight hosting transparency)** | 🟡 NEW | **2026-12-31 (eve of effect date):** Takes effect Jan 1, 2027 for hosting platforms (Hugging Face, GitHub); device makers Jan 1, 2028 | HF/GitHub published compliance posture by Jan 1; first AB-853-compliance-as-a-service startup; whether NY/WA/IL follow in H1 2027; device-maker tooling pipeline through 2028 |
+| **Gemini Flash price doubling Jan 1, 2027** | 🟡 NEW | **2026-12-31 (eve):** Gemini 3.8/3.6 Flash from $0.75/$3.75 → $1.50/$7.50 per M tokens. Collapses to Helium parity. | OpenRouter / routing-startup response in 72 hours; Google ships a cheaper Helium-Lite SKU? Which Chinese open-weight claims the new cheap-leg slot on OpenRouter leaderboards (Qwen Turbo vs DeepSeek V4.1 Flash) |
+| **Skills over MCP GA in Claude Code** | 🟡 NEW | **2026-12-18 (v2.1.353):** GA'd 7 days after VS Code. On by default Pro/Max/Ultra. Admin-gated Team/Enterprise. Not HIPAA, not pre-Opus-5.0 models | First Tier-1 MCP server (GitHub, Linear, Notion, Slack, Sentry) to publish an official skill library; first "skills marketplace" startup to raise; usage data in next Anthropic earnings |
 
 ---
 
